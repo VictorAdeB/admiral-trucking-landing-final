@@ -1,0 +1,74 @@
+.hero {
+  height: 260px;
+  /* width: 100vw; */
+  margin-left: calc(50% - 50vw);
+
+  background-image: url("/images/truck.jpg"); 
+  background-size: cover;
+  background-position: center;
+
+  display: flex;
+  align-items: center;   
+  position: relative;
+}
+
+body {
+    width: 100%;
+    /* overflow-x: hidden; */
+}
+
+.content img {
+  display: block;
+  margin: 0 auto 30px; /* centers + space below */
+  max-width: 100%;
+  width: 590px;
+  height: auto;
+}
+
+.hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(122, 31, 31, 0.5);
+}
+
+
+.hero h1 {
+  position: relative;
+  /* max-width: 900px; */
+  width: 100%;
+  margin: 0 auto;
+  padding: 0 8rem;
+
+  color: white;
+  font-size: 2.8rem;
+}
+
+
+
+
+.content h2 {
+  margin-top: 30px;
+  margin-bottom: 10px;
+  color: black;
+  background-color: white;
+}
+
+.content p {
+  line-height: 1.6;
+  color: black;
+  background-color: white;
+}
+.contentwrapper {
+  /* width: 100vw; */
+  margin-left: calc(50% - 50vw);
+  background: white;
+  padding: 40px 0;
+}
+
+.content {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 0 2rem;
+  color: black;
+}

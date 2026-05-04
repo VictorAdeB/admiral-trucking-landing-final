@@ -1,0 +1,148 @@
+
+
+.bgbrand {
+  background-color: var(--brand);
+}
+.section {
+  padding: 4rem 0;
+}
+.textwhite {
+  color: white;
+}
+
+.container {
+  /* max-width: 1440px; */
+  width:100%;
+  margin: 0;
+  padding: 0 20px;
+ 
+}
+.heading6bold {
+  font-family: var(--heading-6-bold-font-family);
+  font-size: var(--heading-6-bold-font-size);
+  font-weight: var(--heading-6-bold-font-weight);
+  line-height: 1.4;
+}
+
+.mb4 {
+  margin-bottom: 1rem;
+}
+
+.footernav a:hover {
+  color: rgb(255, 234, 234);
+}
+
+.heading7 {
+  font-family: var(--heading-7-font-family);
+  font-size: var(--heading-7-font-size);
+  font-weight: var(--heading-7-font-weight);
+  letter-spacing: var(--heading-7-letter-spacing);
+  line-height: 1.5;
+}
+
+
+
+.grid {
+  display: grid;
+  gap: 2rem;
+}
+
+.gridcols4 {
+  grid-template-columns: repeat(4, 1fr);
+}
+
+.gap8 {
+  gap: 2rem;
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+  .gridcols4 {
+      grid-template-columns: repeat(2, 1fr);
+  }
+  
+  .gridcols2 {
+      grid-template-columns: 1fr;
+  }
+  
+  .headercontent {
+      padding: 0 1rem;
+  }
+  .hiddenimg {
+      display: none !important;
+  }
+  .imgresize {
+      width: 60% !important;
+      margin: 0 auto !important;
+      height: 400px !important;
+  }
+}
+
+@media (max-width: 768px) {
+  .heading1bold {
+      font-size: 48px;
+  }
+  .hiddenimg {
+    display: none !important;
+} 
+.imgresize {
+  width: 80% !important;
+  margin: 0 auto !important;
+  height: 330px !important;
+}
+  .heading3bold {
+      font-size: 36px;
+  }
+  
+  .heading5bold,
+  .heading5 {
+      font-size: 24px;
+  }
+  
+  .container {
+      padding: 0 16px;
+  }
+  
+  .herosection {
+      height: 700px;
+  }
+  
+  .gridcols4 {
+      grid-template-columns: 1fr;
+  }
+  
+  .flexcolmobile {
+      flex-direction: column;
+  }
+  
+  .section {
+      padding: 2rem 0;
+  }
+  .marginauto{
+    margin: auto !important;
+  }
+}
+
+@media (max-width: 480px) {
+  .heading1bold {
+      font-size: 32px;
+  }
+  
+  .heading3bold {
+      font-size: 28px;
+  }
+  
+  .heading5bold,
+  .heading5 {
+      font-size: 20px;
+  }
+  
+  .heading6bold {
+      font-size: 18px;
+  }
+  
+  .btn {
+      padding: 10px 20px;
+      font-size: 16px;
+  }
+}

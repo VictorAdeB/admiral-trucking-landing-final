@@ -1,0 +1,73 @@
+:root {
+  --app-background: rgba(255, 255, 255, 1);
+  --black: rgba(28, 28, 28, 1);
+  --brand: rgba(209, 38, 31, 1);
+  --neutral: rgba(255, 255, 255, 1);
+  --neutral-ash: rgba(246, 246, 246, 1);
+  --light-red: 4px -1px 17px 15px rgba(209, 38, 31, 0.25);
+  --mid: 0px 6px 30px 5px rgba(27, 27, 27, 0.12);
+  
+  /* Typography Variables */
+  --heading-1-bold-font-family: "Roboto", Helvetica;
+  --heading-1-bold-font-size: 96px;
+  --heading-1-bold-font-weight: 700;
+  --heading-1-bold-letter-spacing: 1.44px;
+  
+  --heading-3-bold-font-family: "Roboto", Helvetica;
+  --heading-3-bold-font-size: 60px;
+  --heading-3-bold-font-weight: 700;
+  --heading-3-bold-letter-spacing: 0.3px;
+  
+  --heading-5-bold-font-family: "Roboto", Helvetica;
+  --heading-5-bold-font-size: 34px;
+  --heading-5-bold-font-weight: 700;
+  --heading-5-bold-letter-spacing: 0.085px;
+  
+  --heading-5-font-family: "Roboto", Helvetica;
+  --heading-5-font-size: 34px;
+  --heading-5-font-weight: 400;
+  --heading-5-letter-spacing: 0.085px;
+  
+  --heading-6-bold-font-family: "Roboto", Helvetica;
+  --heading-6-bold-font-size: 24px;
+  --heading-6-bold-font-weight: 700;
+  
+  --heading-7-bold-font-family: "Roboto", Helvetica;
+  --heading-7-bold-font-size: 20px;
+  --heading-7-bold-font-weight: 700;
+  --heading-7-bold-letter-spacing: 0.030000001192092896px;
+  
+  --heading-7-font-family: "Roboto", Helvetica;
+  --heading-7-font-size: 20px;
+  --heading-7-font-weight: 400;
+  --heading-7-letter-spacing: 0.030000001192092896px;
+  
+  --heading-8-bold-font-family: "Roboto", Helvetica;
+  --heading-8-bold-font-size: 18px;
+  --heading-8-bold-font-weight: 700;
+  --heading-8-bold-letter-spacing: 0.09px;
+  
+  --heading-8-font-family: "Roboto", Helvetica;
+  --heading-8-font-size: 18px;
+  --heading-8-font-weight: 400;
+  --heading-8-letter-spacing: 0.09px;
+  
+  --sub-1-med-font-family: "Roboto", Helvetica;
+  --sub-1-med-font-size: 16px;
+  --sub-1-med-font-weight: 500;
+  --sub-1-med-letter-spacing: 0.024000000953674317px;
+}
+
+#root {
+  /* width: 1126px; */
+  width: 100%;
+  margin: 0 auto;
+  text-align: center;
+  /* border-inline: 1px solid var(--border); */
+  min-height: 100svh;
+  overflow-x: hidden;
+  /* display: flex;
+  flex-direction: column; */
+  /* box-sizing: border-box; */
+}
+
