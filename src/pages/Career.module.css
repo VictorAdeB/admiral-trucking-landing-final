@@ -10,6 +10,10 @@
   position: relative;
 }
 
+li {
+  list-style-type: none;
+}
+
 .hero::before {
   content: "";
   position: absolute;
@@ -40,12 +44,18 @@
   color: black;
 }
 
+.jobDetails {
+  margin-top: -260px;
+}
+
 .content img {
   display: block;
   margin: 0 auto 30px;
   max-width: 100%;
   width: 590px;
   height: auto;
+  position: relative;
+  top: -130px;
 }
 
 .content h2 {
@@ -62,17 +72,47 @@
 }
 
 /* Job list */
-.joblist {
+/* .joblist {
   margin-top: 20px;
   padding-left: 20px;
+} */
+
+/* .joblist li {
+  margin-bottom: 10px;
+  line-height: 1.6;
+} */
+
+/* Red bullet points */
+/* .joblist li::marker {
+  color: #c00;
+  margin-right: 0px !important;
+  padding-right: 0px !important;
+  width: 10px;
+  height: 10px;
+} */
+
+/* Job list - Best version */
+.joblist {
+  margin-top: 25px;
+  padding-left: 0;
 }
 
 .joblist li {
-  margin-bottom: 10px;
+  margin-bottom: 12px;
   line-height: 1.6;
+  padding-left: 1.4em;           
+  position: relative;
 }
 
-/* Red bullet points */
-.joblist li::marker {
+.joblist li::before {
+  content: "•";
   color: #c00;
+  font-size: 1.4em;
+  position: absolute;
+  left: 0;
+  right: 250px;
+  line-height: 1;
+  /* margin-left: 50px; */
+  /* position: relative;
+  left: 0px; */
 }

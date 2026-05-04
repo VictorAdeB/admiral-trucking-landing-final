@@ -2,7 +2,7 @@
   height: 260px;
   margin-left: calc(50% - 50vw);
 
-  background-image: url("/images/truck.jpg");
+  background-image: url("../asset/Rectangle\ 21.png");
   background-size: cover;
   background-position: center;
 
@@ -21,9 +21,14 @@
 .hero h1 {
   position: relative; /* keeps text above overlay */
   max-width: 900px;
-  margin: 0 auto;
+  /* margin: 0 auto; */
   padding: 0 2rem;
 
   color: white;
   font-size: 2.8rem;
+}
+
+.txtcont {
+  display: flex;
+  justify-content: space-between;
 }

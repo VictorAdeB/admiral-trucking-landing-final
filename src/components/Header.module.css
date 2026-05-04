@@ -41,6 +41,18 @@
   width: 120px;
   height: 46px;
 }
+.drawerlogo {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  /* padding: 1rem 0; */
+}
+
+.logos {
+  /* margin: auto !important; */
+  width: 120px;
+  height: 46px;
+}
 
 .navlinks {
   display: flex;
@@ -63,6 +75,23 @@
 }
 .navlinks li a:visited {
   color: rgba(209, 38, 31, 0.25);
+}
+
+.navlink {
+  text-decoration: none;
+  color: var(--brand);
+  position: relative;
+  padding-bottom: 4px;
+}
+
+/* Hover underline */
+.navlink:hover {
+  border-bottom: 2px solid var(--brand);
+}
+
+/* Active underline */
+.active {
+  border-bottom: 2px solid var(--brand);
 }
 
 .heading7bold {
@@ -187,6 +216,25 @@
   color: rgb(255, 234, 234);
 }
 
+.drawerNav {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  padding-top: 2rem;
+  text-align: center;
+}
+
+.drawerNav a {
+  text-decoration: none;
+  color: var(--brand);
+  font-size: 18px;
+}
+
+.drawerNav a:hover {
+  color: rgb(218, 65, 60);
+}
+
 /* Responsive Design */
 @media (max-width: 1024px) {
   .gridcols4 {
@@ -209,6 +257,8 @@
       height: 400px !important;
   }
 }
+
+
 
 @media (max-width: 768px) {
   .heading1bold {
@@ -233,10 +283,6 @@
   
   .container {
       padding: 0 16px;
-  }
-  
-  .herosection {
-      height: 700px;
   }
   
   .gridcols4 {

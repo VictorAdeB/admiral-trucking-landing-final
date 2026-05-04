@@ -1,10 +1,15 @@
 import styles from "./Tracking.module.css";
 import Hero from "../components/Hero";
 import Footer from "../components/Footer";
+import Trucker from "../asset/pngwing.com - 2022-10-16T135405 1.png"
+import Header from "../components/Header";
 
 function Tracking() {
   return (
     <>
+    <div>
+      <Header />
+    </div>
       <Hero title="Track" />
     
     <div className={styles.contentwrapper}>
@@ -12,7 +17,7 @@ function Tracking() {
 
       
 
-        <img src="/images/locate.jpg" alt="locate" />
+        <img src={Trucker} alt="Location" />
 
                   <p>Technology plays a major role at Admiral Trucker (Nig) Ltd., from equipment monitoring/tracking to information systems to customer service.
                      Our goal is to drive costs down and efficiency levels up.<br />

@@ -1,12 +1,12 @@
 
-import { useState, useEffect } from "react";
+import { useState, } from "react";
 import classes from "./Landing.module.css";
 // import mainLogo from "../assets/screenshot--8--1-1.png";
 import rider from "../assets/rectangle-13.svg";
 import truck from "../assets/rectangle-14.svg";
 import trucks from "../assets/rectangle-17.svg";
-import NigeriaMap from "../assets/vector-1.svg";
-import Delivery from "../assets/group-11.png";
+import NigeriaMap from "../asset/Mapdots.png";
+// import Delivery from "../assets/group-11.png";
 import newsImg from "../assets/rectangle-19.svg";
 import newsImage from "../assets/rectangle-20.svg";
 import Footer from "../components/Footer";
@@ -275,12 +275,12 @@ function Landing() {
             
             <div className={`${classes.destinationsbg} ${classes.mxauto} ${classes.mb16} ${classes.imgresize}`} style={{width: "750px", height: "610px", maxWidth: "100%", position: "relative"}}>
                 <div style={{position: "relative", width: "503px", height: "501px", top: "59px", margin: "0 auto"}}>
-                    <img src={NigeriaMap} className={classes.hiddenimg} alt="Vector map of Nigeria" style={{position: "absolute", width: "482px", height: "483px", top: "13px", left: "10px"}} />
-                    <img src={Delivery} className={classes.hiddenimg} alt="Delivery locations across Nigeria" style={{position: "absolute", width: "503px", height: "501px", top: 0, left: 0}} />
+                    <img src={NigeriaMap} className={classes.hiddenimg} alt="Vector map of Nigeria"  />
+                    {/* <img src={Delivery} className={classes.hiddenimg} alt="Delivery locations across Nigeria" style={{position: "absolute", width: "503px", height: "501px", top: 0, left: 0}} /> */}
                 </div>
             </div>
             
-            <p className={`${classes.heading5} ${classes.textblack} ${classes.maxw4xl} ${classes.mxauto}`}>
+            <p className={`${classes.heading5} ${classes.textblack} ${classes.maxw4xl} ${classes.mxauto} ${classes.textup}`}>
                 From the major cities to extremely remote locations, our services, geographically hold no bounds in Nigeria.
             </p>
         </div>

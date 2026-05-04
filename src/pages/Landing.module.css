@@ -619,26 +619,53 @@ nav a:hover {
   /* padding: 0 !important; */
 }
 
+.hiddenimg {
+  position: absolute;
+   /* width: 482px;
+    height: 483px; */
+     top: 13px;
+     left: 10px;
+}
+
 /* Responsive Design */
 @media (max-width: 1024px) {
   .gridcols4 {
-      grid-template-columns: repeat(2, 1fr);
+      grid-template-columns: repeat(1, 1fr);
+      /* grid-template-columns: repeat(2, 1fr); */
   }
   
   .gridcols2 {
       grid-template-columns: 1fr;
   }
+  .hiddenimg {
+  position: absolute;
+   width: auto;
+    height: 283px;
+   /* width: 382px;
+    height: 383px; */
+     top: 13px;
+     left: -10px;
+     bottom: 50px;
+}
+
+.textup { 
+  margin-top: 150px;
+}
+
   
   .headercontent {
       padding: 0 1rem;
   }
-  .hiddenimg {
+  /* .hiddenimg {
       display: none !important;
-  }
+  } */
   .imgresize {
       width: 60% !important;
       margin: 0 auto !important;
       height: 400px !important;
+  }
+  .sectiontitle{
+    margin-bottom: 0rem !important;
   }
 }
 
@@ -646,11 +673,9 @@ nav a:hover {
   .heading1bold {
       font-size: 48px;
   }
-  .hiddenimg {
-    display: none !important;
-} 
+
 .imgresize {
-  width: 80% !important;
+  /* width: 80% !important; */
   margin: 0 auto !important;
   height: 330px !important;
 }
@@ -695,6 +720,20 @@ nav a:hover {
   .heading3bold {
       font-size: 28px;
   }
+
+   .hiddenimg {
+  position: absolute;
+   width: auto;
+    height: 183px;
+   /* width: 382px;
+    height: 383px; */
+     top: 13px;
+     left: -10px;
+     bottom: 50px;
+}
+.textup {
+  /* margin-top: 0px !important; */
+}
   
   .heading5bold,
   .heading5 {
@@ -742,4 +781,21 @@ a:focus {
 .btn:focus {
   /* outline: 2px solid var(--brand); */
   outline-offset: 2px;
+}
+
+.footerlink {
+  text-decoration: none;
+  color: white; /* keeps your footer text white */
+  position: relative;
+  padding-bottom: 4px;
+}
+
+/* Hover underline */
+.footerlink:hover {
+  border-bottom: 2px solid var(--brand);
+}
+
+/* Active underline */
+.active {
+  border-bottom: 2px solid var(--brand);
 }

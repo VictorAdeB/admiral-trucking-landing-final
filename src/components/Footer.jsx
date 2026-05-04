@@ -1,5 +1,6 @@
 // import { useState, useEffect } from "react";
 import classes from "./Footer.module.css";
+import { NavLink } from "react-router-dom";
 import minLogo from "../assets/screenshot--8--1.png";
 
 
@@ -7,6 +8,20 @@ function Footer() {
      function getCurrentYear() {
         return new Date().getFullYear();
       }
+
+
+const getNavClass = ({ isActive }) =>
+  `${classes.heading7} ${classes.textwhite} ${classes.footerlink} ${
+    isActive ? classes.active : ""
+  }`;
+
+// 👇 reusable scroll handler
+const handleScrollTop = () => {
+  window.scrollTo({
+    top: 0,
+    behavior: "smooth", // remove if you want instant jump
+  });
+};
 
   return (
    <div>
@@ -22,22 +37,47 @@ function Footer() {
                 
                 {/* <!-- Company links column --> */}
                 {/* <div className={classes.smflex}> */}
-                <div >
-                    <h3 className={`${classes.heading6bold} ${classes.mb4}`}>Company</h3>
-                    <ul className={classes.footernav} style={{listStyle: "none", padding: "0"}}>
-                        <li style={{marginBottom: "1rem"}}><a href="#" className={`${classes.heading7} ${classes.textwhite}`}>Home</a></li>
-                        <li style={{marginBottom: "1rem"}}><a href="#about" className={`${classes.heading7} ${classes.textwhite}`}>About</a></li>
-                        <li style={{marginBottom: "1rem"}}><a href="#services" className={`${classes.heading7} ${classes.textwhite}`}>Services</a></li>
-                        {/* <li style={{marginBottom: "1rem"}}><a href="#tracking" className="heading-7 text-white">Tracking</a></li>
-                        <li style={{marginBottom: "1rem"}}><a href="#career" className="heading-7 text-white">Career</a></li> */}
-                    </ul>
-                </div>
+                <div>
+            <h3 className={`${classes.heading6bold} ${classes.mb4}`}>Company</h3>
+
+            <ul className={classes.footernav} style={{ listStyle: "none", padding: "0" }}>
+                <li style={{ marginBottom: "1rem" }}>
+                <NavLink to="/" className={getNavClass} onClick={handleScrollTop}>
+                    Home
+                </NavLink>
+                </li>
+
+                <li style={{ marginBottom: "1rem" }}>
+                <NavLink to="/about-us" className={getNavClass} onClick={handleScrollTop}>
+                    About
+                </NavLink>
+                </li>
+
+                <li style={{ marginBottom: "1rem" }}>
+                <NavLink to="/services" className={getNavClass} onClick={handleScrollTop}>
+                    Services
+                </NavLink>
+                </li>
+
+                <li style={{ marginBottom: "1rem" }}>
+                <NavLink to="/tracking" className={getNavClass} onClick={handleScrollTop}>
+                    Tracking
+                </NavLink>
+                </li>
+
+                <li style={{ marginBottom: "1rem" }}>
+                <NavLink to="/careers" className={getNavClass} onClick={handleScrollTop}>
+                    Career
+                </NavLink>
+                </li>
+            </ul>
+            </div>
                 
                 {/* <!-- Services links column --> */}
                 <div>
                     <h3 className={`${classes.heading6bold} ${classes.mb4}`}>Services</h3>
                     <ul className={classes.footernav} style={{listStyle: "none", padding: "0"}}>
-                        <li style={{marginBottom: "1rem"}}><a href="#" className={`${classes.heading7} ${classes.textwhite}`}>Road Haulage & Logistics</a></li>
+                        <li style={{marginBottom: "1rem"}}><a href="#" className={`${classes.heading7} ${classes.textwhite}`} >Road Haulage & Logistics</a></li>
                         <li style={{marginBottom: "1rem"}}><a href="#" className={`${classes.heading7} ${classes.textwhite}`}>Distribution & Warehousing</a></li>
                         <li style={{marginBottom: "1rem"}}><a href="#" className={`${classes.heading7} ${classes.textwhite}`}>Equipment Leasing</a></li>
                         <li style={{marginBottom: "1rem"}}><a href="#" className={`${classes.heading7} ${classes.textwhite}`}>Support Services</a></li>

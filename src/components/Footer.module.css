@@ -1,4 +1,8 @@
-
+a,
+ul li {
+  text-decoration: none;
+  color: unset; 
+}
 
 .bgbrand {
   background-color: var(--brand);
