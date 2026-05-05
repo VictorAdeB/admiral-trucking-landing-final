@@ -1,12 +1,10 @@
 
-import { useState, } from "react";
+
 import classes from "./Landing.module.css";
-// import mainLogo from "../assets/screenshot--8--1-1.png";
 import rider from "../assets/rectangle-13.svg";
 import truck from "../assets/rectangle-14.svg";
 import trucks from "../assets/rectangle-17.svg";
 import NigeriaMap from "../asset/Mapdots.png";
-// import Delivery from "../assets/group-11.png";
 import newsImg from "../assets/rectangle-19.svg";
 import newsImage from "../assets/rectangle-20.svg";
 import Footer from "../components/Footer";
@@ -19,66 +17,10 @@ import NumberFour from "../asset/Group 6.svg";
 
 function Landing() {
 
-    const [isOpen, setIsOpen] = useState(false);
-
-    // const toggleMenu = () => setIsOpen(!isOpen);
-    
-   
-
-    //   useEffect(() => {
-    //     const handleResize = () => {
-    //       if (window.innerWidth > 768) {
-    //         setIsOpen(false);
-    //       }
-    //     };
-    
-    //     window.addEventListener("resize", handleResize);
-    //     return () => window.removeEventListener("resize", handleResize);
-    //   }, []);
-
   return (
    <body>
     {/* <!-- Hero Banner Section --> */}
     <section className={classes.herosection}>
-  
-        {/* <header className={classes.siteheader}>
-            <div className={classes.headercontent}>
-     
-                <img className={classes.logo} alt="Admiral Trucker Logo" src={mainLogo} />
-                
- <ul className={classes.navlinks}>
-        <li><a href="#" className={`${classes.heading7bold} ${classes.brandcolor}`}>Home</a></li>
-        <li><a href="#about" className={`${classes.heading7} ${classes.brandcolor}`}>About</a></li>
-        <li><a href="#services" className={`${classes.heading7} ${classes.brandcolor}`}>Services</a></li>
-
-        <li><a href="#contact" className={`${classes.heading7} ${classes.brandcolor}`}>Contact Us</a></li>
-      </ul>
-
-     
-            </div>
-
-      
-           
-      <div className={classes.harmcont}>
-      <div className={`${classes.hamburger} ${isOpen ? classes.open : ""}`} onClick={toggleMenu}>
-        <span className={classes.top}></span>
-        <span className={classes.middle}></span>
-        <span className={classes.bottom}></span>
-      </div>
-      </div>
-
-
-      <ul className={`${classes.mobilenav} ${isOpen ? classes.open : ""}`}>
-        <li><a href="#" onClick={toggleMenu}>Home</a></li>
-        <li><a href="#about" onClick={toggleMenu}>About</a></li>
-        <li><a href="#services" onClick={toggleMenu}>Services</a></li>
-       
-        <li><a href="#contact" onClick={toggleMenu}>Contact Us</a></li>
-      </ul>
-
-
-      
-        </header> */}
         <div>
             <Header />
         </div>
@@ -87,9 +29,9 @@ function Landing() {
         <div style={{width: "100%"}} className={classes.herooverlay}></div>
         
         {/* <!-- Hero Content --> */}
-       <div className={`${classes.herocontent} ${isOpen ? classes.heroactivemobile : ""}`}>
+       <div className={classes.herocontent}>
             <h1 
-                className={`${classes.heading1bold} ${classes.textwhite} ${isOpen ? classes.textactive : ""}`}
+                className={`${classes.heading1bold} ${classes.textwhite}`}
             >
                 Your partner for first class haulage services
             </h1>
