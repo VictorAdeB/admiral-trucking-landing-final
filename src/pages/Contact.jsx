@@ -3,6 +3,9 @@ import classes from "./Contact.module.css";
 import Footer from "../components/Footer";
 import Header from "../components/Header";
 import Hero from "../components/Hero";
+import Locate from "../asset/location.svg";
+import Email from "../asset/sms.svg";
+import Phone from "../asset/call.svg";
 
 export default function ContactSection() {
   return (
@@ -26,29 +29,35 @@ export default function ContactSection() {
         <div className={classes.infoRow}>
           
           <div className={classes.infoBox}>
-            {/* <img src="/icons/location.png" alt="location" /> */}
-            <div className={classes.iconPlaceholder}></div>
+            <img src={Locate} alt="location" width={100} height={100} />
+            {/* <div className={classes.iconPlaceholder}></div> */}
             <p className={classes.infoTitle}>Location</p>
             <p className={classes.infoText}>
-              90, Olorunfemi Adeyemi Street, Ikeja, Lagos, Nigeria.
+              9b, Olatunde Ayoola Ave.,
+                Obanikoro, Lagos,
+                Nigeria.
             </p>
           </div>
 
           <div className={classes.infoBox}>
-            {/* <img src="/icons/email.png" alt="email" /> */}
-            <div className={classes.iconPlaceholder}></div>
+            <img src={Email} width={100} height={100} alt="email" />
+            {/* <div className={classes.iconPlaceholder}></div> */}
             <p className={classes.infoTitle}>E-Mail</p>
             <p className={classes.infoText}>
-              info@yourdomain.co.uk
+              info@admiraltrucker.net
             </p>
           </div>
 
           <div className={classes.infoBox}>
-            {/* <img src="/icons/phone.png" alt="phone" /> */}
-            <div className={classes.iconPlaceholder}></div>
+            <img src={Phone} alt="phone" width={100} height={100} />
+            {/* <div className={classes.iconPlaceholder}></div> */}
             <p className={classes.infoTitle}>Phone</p>
             <p className={classes.infoText}>
-              +234 812 345 6789
+              +234-0-8033941484
+
+            </p>
+            <p className={classes.infoText}>
+              +234-0-8053941484
             </p>
           </div>
 
@@ -83,7 +92,7 @@ export default function ContactSection() {
             <Grid.Col span={12}>
               <Textarea
                 placeholder="Type your message here"
-                minRows={5}
+                minRows={9}
                 classNames={{ input: classes.textarea }}
               />
             </Grid.Col>

@@ -9,6 +9,7 @@
   display: flex;
   align-items: center;
   position: relative;
+  width: auto;
 }
 
 .hero::before {
@@ -22,13 +23,45 @@
   position: relative; /* keeps text above overlay */
   max-width: 900px;
   /* margin: 0 auto; */
-  padding: 0 2rem;
-
+  /* padding: 0 2rem; */
   color: white;
-  font-size: 2.8rem;
+  /* font-size: 2.8rem; */
+  text-align: left;
+  margin-left: 3.8rem;
+  font-size: 60px;
+  font-weight: 700;
 }
 
 .txtcont {
   display: flex;
   justify-content: space-between;
+}
+
+.txtcolor {
+ color: hsla(0, 0%, 100%, 1);
+ z-index: 10;
+ font-size: 24px;
+ font-weight: 400;
+ margin-top: 28px;
+ /* display: flex;
+ gap: 10px; */
+}
+
+.txtcolor span:first-child,
+.txtcolor span:last-child {
+  text-decoration: underline;
+}
+
+.txtcolor span:first-child {
+  margin-right: 15px;
+}
+
+.txtcolor span:last-child {
+   margin-left: 15px;
+}
+
+@media (max-width: 768px) {
+  .txtcolor {
+    display: none;
+  }
 }

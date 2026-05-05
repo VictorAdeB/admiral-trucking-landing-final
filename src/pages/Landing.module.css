@@ -1,4 +1,7 @@
 /* Admiral Trucker Website Styles */
+body {
+    font-family: "Roboto", sans-serif;
+}
 
 /* CSS Custom Properties */
 :root {
@@ -644,13 +647,13 @@ nav a:hover {
    /* width: 382px;
     height: 383px; */
      top: 13px;
-     left: -10px;
+     /* left: -10px; */
      bottom: 50px;
 }
 
-.textup { 
+/* .textup { 
   margin-top: 150px;
-}
+} */
 
   
   .headercontent {

@@ -32,11 +32,13 @@ function Header() {
         <header className={classes.siteheader}>
           <div className={classes.headercontent}>
             {/* Logo */}
+            {/* <div className={classes.logocont}> */}
             <img
               className={classes.logo}
               alt="Admiral Trucker Logo"
               src={mainLogo}
             />
+            {/* </div> */}
 
             {/* Desktop Navigation */}
             <ul className={classes.navlinks}>

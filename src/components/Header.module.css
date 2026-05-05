@@ -10,6 +10,8 @@
   width: 100% !important; */
 }
 
+
+
 .siteheader {
   display: flex;
   justify-content: space-between;
@@ -23,6 +25,9 @@
   position: relative;
   z-index: 10;
   width: 100%;
+}
+body {
+    font-family: "Roboto", sans-serif;
 }
 
 .headercontent {
@@ -40,6 +45,8 @@
 .logo {
   width: 120px;
   height: 46px;
+  position: relative;
+  left: 2rem;
 }
 .drawerlogo {
   display: flex;
@@ -60,6 +67,7 @@
   gap: 1.5rem;
   width: unset !important;
     padding: 10px;
+    margin-right: 2rem;
 }
 
 .navlinks li a {

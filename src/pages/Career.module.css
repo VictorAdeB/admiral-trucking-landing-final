@@ -1,3 +1,7 @@
+body {
+    font-family: "Roboto", sans-serif;
+}
+
 /* Hero section */
 .hero {
   height: 260px;
@@ -46,6 +50,8 @@ li {
 
 .jobDetails {
   margin-top: -260px;
+  font-size: 20px;
+  font-weight: 400;
 }
 
 .content img {

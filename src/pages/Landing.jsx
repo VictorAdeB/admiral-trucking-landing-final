@@ -11,6 +11,10 @@ import newsImg from "../assets/rectangle-19.svg";
 import newsImage from "../assets/rectangle-20.svg";
 import Footer from "../components/Footer";
 import Header from "../components/Header";
+import NumberOne from "../asset/Group 4.svg"
+import NumberTwo from "../asset/Group 4 (2).svg"
+import NumberThree from "../asset/Group 5.svg";
+import NumberFour from "../asset/Group 6.svg";
 
 
 function Landing() {
@@ -229,7 +233,8 @@ function Landing() {
                     <div className={`${classes.flex} ${classes.flexcol}`} style={{gap: "2.5rem"}}>
                         <div className={`${classes.flex} ${classes.itemscenter}`}>
                             <div className={`${classes.edgepointbg} ${classes.flex} ${classes.itemscenter} ${classes.justifycenter}`} style={{width: "49px", height: "54px", marginRight: "22px"}}>
-                                <span className={`${classes.heading5bold} ${classes.textwhite}`}>1</span>
+                                {/* <span className={`${classes.heading5bold} ${classes.textwhite}`}>1</span> */}
+                                <img src={NumberOne} alt="Number One" style={{width: "100%", height: "100%"}} />
                             </div>
                             <div className={`${classes.heading7} ${classes.textblack}`}>
                                 State of the art infrastructure for efficient customer services
@@ -238,7 +243,8 @@ function Landing() {
                         
                         <div className={`${classes.flex} ${classes.itemscenter}`}>
                             <div className={`${classes.edgepointbg} ${classes.flex} ${classes.itemscenter} ${classes.justifycenter}`} style={{width: "49px", height: "54px", marginRight: "22px"}}>
-                                <span className={`${classes.heading5bold} ${classes.textwhite}`}>2</span>
+                                {/* <span className={`${classes.heading5bold} ${classes.textwhite}`}>2</span> */}
+                                <img src={NumberTwo} alt="Number Two" style={{width: "100%", height: "100%"}} />
                             </div>
                             <div className={`${classes.heading7} ${classes.textblack}`}>
                                 Flexibility in response to client's needs
@@ -247,7 +253,8 @@ function Landing() {
                         
                         <div className={`${classes.flex} ${classes.itemscenter}`}>
                             <div className={`${classes.edgepointbg} ${classes.flex} ${classes.itemscenter} ${classes.justifycenter}`} style={{width: "49px", height: "54px", marginRight: "22px"}}>
-                                <span className={`${classes.heading5bold} ${classes.textwhite}`}>3</span>
+                                {/* <span className={`${classes.heading5bold} ${classes.textwhite}`}>3</span> */}
+                                <img src={NumberThree} alt="Number Three" style={{width: "100%", height: "100%"}} />
                             </div>
                             <div className={`${classes.heading7} ${classes.textblack}`}>
                                 Our services are scalable; which means flexibility to take care of business sizes
@@ -256,7 +263,8 @@ function Landing() {
                         
                         <div className={`${classes.flex} ${classes.itemscenter}`}>
                             <div className={`${classes.edgepointbg} ${classes.flex} ${classes.itemscenter} ${classes.justifycenter}`} style={{width: "49px", height: "54px", marginRight: "22px"}}>
-                                <span className={`${classes.heading5bold} ${classes.textwhite}`}>4</span>
+                                {/* <span className={`${classes.heading5bold} ${classes.textwhite}`}>4</span> */}
+                                <img src={NumberFour} alt="Number Four" style={{width: "100%", height: "100%"}} />
                             </div>
                             <div className={`${classes.heading7} ${classes.textblack}`}>
                                 Highly committed and motivated staff

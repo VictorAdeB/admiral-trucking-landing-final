@@ -1,3 +1,7 @@
+body {
+    font-family: "Roboto", sans-serif;
+}
+
 .wrapper {
   background: #fff;
   padding: 40px 20px;
@@ -5,8 +9,8 @@
 
 /* Main Title */
 .mainTitle {
-  font-size: 18px;
-  font-weight: 600;
+  font-size: 20px;
+  font-weight: 700;
   margin-bottom: 30px;
 }
 
@@ -35,9 +39,9 @@
 }
 
 .serviceTitle {
-  font-size: 13px;
-  font-weight: 600;
-  color: red;
+  font-size: 24px;
+  font-weight: 700;
+  color: var(--brand);
   margin-bottom: 5px;
 }
 
@@ -48,21 +52,24 @@
 
 /* Text Block */
 .textBlock {
+  margin-top: 30px;
   margin-bottom: 25px;
 }
 
 .textBlock p {
-  font-size: 13px;
-  color: #333;
+  font-size: 20px;
+  font-weight: 400;
+  /* color: #333; */
   margin-bottom: 10px;
   line-height: 1.6;
 }
 
 /* Section Titles */
 .sectionTitle {
-  font-size: 22px;
+  font-size: 60px;
   font-weight: 700;
-  color: red;
+  color: var(--brand);;
+  text-align: left;
   margin: 30px 0 15px;
 }
 
@@ -76,19 +83,42 @@
 
 /* List */
 .list {
-  margin-top: 10px;
+  margin-top: 45px;
   padding-left: 20px;
+  font-size: 20px;
+  font-weight: 400;
+  margin-bottom: 60px;
 }
 
 .list li {
   margin-bottom: 6px;
-  font-size: 13px;
+  /* font-size: 13px; */
   position: relative;
 }
+/* 
+.joblist li {
+  margin-bottom: 12px;
+  line-height: 1.6;
+  padding-left: 1.4em;           
+  position: relative;
+} */
 
-.list li::marker {
-  color: red;
+.list li::before {
+  content: "•";
+  color: #c00;
+  font-size: 1.4em;
+  position: absolute;
+  left: 0;
+  right: 800px;
+  line-height: 1;
+  /* margin-left: 50px; */
+  /* position: relative;
+  left: 0px; */
 }
+
+/* li::marker {
+  color: red;
+} */
 
 /* Other Services */
 .otherServices {
@@ -96,6 +126,7 @@
   gap: 40px;
   margin-top: 20px;
   flex-wrap: wrap;
+  margin-bottom: 40px;
 }
 
 .otherItem {
@@ -112,13 +143,20 @@
 }
 
 .otherTitle {
-  font-weight: 600;
+  font-weight: 700;
+  font-size: 34px;
   margin-bottom: 5px;
+  color: var(--brand);
+  margin-top: 10px;
+  margin-bottom: 10px;
 }
 
 .otherText {
-  font-size: 13px;
-  color: #555;
+  font-size: 20px;
+  /* color: #555; */
+  font-weight: 700;
+  color: hsla(0, 0%, 0%, 1);
+
 }
 
 /* Responsive */
