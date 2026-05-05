@@ -1,0 +1,138 @@
+.wrapper {
+  background: #fff;
+  padding: 40px 20px;
+}
+
+/* Main Title */
+.mainTitle {
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 30px;
+}
+
+/* Services Row */
+.servicesRow {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  margin-bottom: 30px;
+  flex-wrap: wrap;
+}
+
+.serviceItem {
+  flex: 1;
+  min-width: 150px;
+  text-align: center;
+}
+
+/* Circle placeholder */
+.circle {
+  width: 90px;
+  height: 90px;
+  margin: 0 auto 10px;
+  background: rgba(255, 0, 0, 0.1);
+  border-radius: 50%;
+}
+
+.serviceTitle {
+  font-size: 13px;
+  font-weight: 600;
+  color: red;
+  margin-bottom: 5px;
+}
+
+.serviceText {
+  font-size: 12px;
+  color: #555;
+}
+
+/* Text Block */
+.textBlock {
+  margin-bottom: 25px;
+}
+
+.textBlock p {
+  font-size: 13px;
+  color: #333;
+  margin-bottom: 10px;
+  line-height: 1.6;
+}
+
+/* Section Titles */
+.sectionTitle {
+  font-size: 22px;
+  font-weight: 700;
+  color: red;
+  margin: 30px 0 15px;
+}
+
+/* Big Image */
+.bigImagePlaceholder {
+  width: 100%;
+  height: 250px;
+  background: #ddd;
+  margin-bottom: 20px;
+}
+
+/* List */
+.list {
+  margin-top: 10px;
+  padding-left: 20px;
+}
+
+.list li {
+  margin-bottom: 6px;
+  font-size: 13px;
+  position: relative;
+}
+
+.list li::marker {
+  color: red;
+}
+
+/* Other Services */
+.otherServices {
+  display: flex;
+  gap: 40px;
+  margin-top: 20px;
+  flex-wrap: wrap;
+}
+
+.otherItem {
+  flex: 1;
+  min-width: 250px;
+}
+
+.iconLarge {
+  width: 60px;
+  height: 60px;
+  background: rgba(255, 0, 0, 0.15);
+  margin-bottom: 10px;
+  border-radius: 10px;
+}
+
+.otherTitle {
+  font-weight: 600;
+  margin-bottom: 5px;
+}
+
+.otherText {
+  font-size: 13px;
+  color: #555;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .servicesRow {
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+
+  .serviceItem {
+    width: 100%;
+  }
+
+  .otherServices {
+    flex-direction: column;
+  }
+}
