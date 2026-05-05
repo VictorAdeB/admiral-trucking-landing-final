@@ -226,7 +226,6 @@ function Landing() {
             <div className={`${classes.destinationsbg} ${classes.mxauto} ${classes.mb16} ${classes.imgresize}`} style={{width: "750px", height: "610px", maxWidth: "100%", position: "relative"}}>
                 <div style={{position: "relative", width: "503px", height: "501px", top: "59px", margin: "0 auto"}}>
                     <img src={NigeriaMap} className={classes.hiddenimg} alt="Vector map of Nigeria"  />
-                    {/* <img src={Delivery} className={classes.hiddenimg} alt="Delivery locations across Nigeria" style={{position: "absolute", width: "503px", height: "501px", top: 0, left: 0}} /> */}
                 </div>
             </div>
             
