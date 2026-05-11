@@ -10,7 +10,7 @@ function Career() {
     <div>
       <Header />
     </div>
-      <Hero title="Career" />
+      <Hero title="Career"  />
     
     <div className={styles.contentwrapper}>
       <div className={styles.content}>

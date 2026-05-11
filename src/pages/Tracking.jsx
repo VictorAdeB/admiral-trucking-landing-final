@@ -1,8 +1,8 @@
 import styles from "./Tracking.module.css";
-import Hero from "../components/Hero";
-import Footer from "../components/Footer";
+import Hero from "../Components/Hero";
+import Footer from "../Components/Footer";
 import Trucker from "../asset/pngwing.com - 2022-10-16T135405 1.png"
-import Header from "../components/Header";
+import Header from "../Components/Header";
 
 function Tracking() {
   return (
@@ -10,7 +10,7 @@ function Tracking() {
     <div>
       <Header />
     </div>
-      <Hero title="Track" />
+      <Hero title="Tracking" />
     
     <div className={styles.contentwrapper}>
       <div className={styles.content}>

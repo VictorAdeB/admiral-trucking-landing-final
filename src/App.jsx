@@ -1,6 +1,6 @@
 
 import { BrowserRouter, Route, Routes } from 'react-router-dom';
-import Landing from './Pages/Landing';
+import Landing from './pages/Landing';
 import AboutUs from './pages/AboutUs';
 import Career from './pages/Career';
 import Tracking from './pages/Tracking';

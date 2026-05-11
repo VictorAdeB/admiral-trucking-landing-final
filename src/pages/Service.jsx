@@ -12,14 +12,18 @@ import Forklift from "../asset/forklifting.jpg";
 import GPS from "../asset/gps.svg";
 import Box from "../asset/box.svg";
 
-export default function ServicesSection() {
+export default function ServicesSection( ) {
   return (
     <>
      <div>
         <Header />
      </div>
         <div style={{}} />
-        <Hero title="Our Services" subtitle="Operational Infrastructure" addtxt="Other Services" />
+        <Hero title="Our Services" 
+        subtitle="Operational Infrastructure" 
+        addtxt="Other Services" 
+
+        />
 
     <div className={classes.wrapper}>
       <Container size="lg">

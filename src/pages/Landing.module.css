@@ -651,9 +651,7 @@ nav a:hover {
      bottom: 50px;
 }
 
-/* .textup { 
-  margin-top: 150px;
-} */
+
 
   
   .headercontent {
@@ -713,6 +711,10 @@ nav a:hover {
   .marginauto{
     margin: auto !important;
   }
+  .textup { 
+  /* margin-top: 150px; */
+  margin-top: 50px !important;
+}
 }
 
 @media (max-width: 480px) {

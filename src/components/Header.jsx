@@ -2,7 +2,7 @@ import { useState, useEffect } from "react";
 import { Drawer } from "@mantine/core";
 import classes from "./Header.module.css";
 import { NavLink } from "react-router-dom";
-import mainLogo from "../assets/screenshot--8--1-1.png";
+import mainLogo from "../assets/admiral-trucker-logo.png";
 
 function Header() {
   const [opened, setOpened] = useState(false);
