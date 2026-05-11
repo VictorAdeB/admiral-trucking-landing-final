@@ -6,6 +6,7 @@ import Career from './pages/Career';
 import Tracking from './pages/Tracking';
 import ContactSection from './pages/Contact';
 import ServicesSection from './pages/Service';
+import NotFound from './pages/NotFound';
 
 
 function App() {
@@ -21,6 +22,7 @@ function App() {
     <Route path="/tracking" element={<Tracking />} />
     <Route path="/contact-us" element={<ContactSection />} />
     <Route path="/services" element={<ServicesSection />} />
+    <Route path="*" element={<NotFound />} />
   </Routes>
 </BrowserRouter>
     </>

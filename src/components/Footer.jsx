@@ -88,7 +88,7 @@ const handleScrollTop = () => {
                 {/* <!-- Contact information column --> */}
                 <div>
                     <h3 className={`${classes.heading6bold} ${classes.mb4}`}>Contact Us</h3>
-                    <ul className={`${classes.footernav} ${classes.marginauto}`} style={{listStyle: "none", padding: "0"}}>
+                    <ul className={`${classes.footernav}`} style={{listStyle: "none", padding: "0"}}>
                         <li style={{marginBottom: "1rem"}}><a href="tel:+2347000009098" className={`${classes.heading7} ${classes.textwhite}`}>+234-7000009098</a></li>
                         <li style={{marginBottom: "1rem", whiteSpace: "wrap" }}><a href="mailto:info@admiraltrucker.net" className={`${classes.heading7} ${classes.textwhite}`}>info@admiraltrucker.net</a></li>
                         <li style={{marginBottom: "1rem"}}><span className={`${classes.heading7} ${classes.textwhite}`}>77th James Street, Lagos State.</span></li>

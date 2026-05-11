@@ -1,0 +1,114 @@
+.notFoundWrapper {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.contentSection {
+    flex: 1;
+    padding: 100px 0;
+    background-color: #FAFAFA;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 2rem;
+    text-align: center;
+}
+
+.messageBox {
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.errorCode {
+    font-size: 120px;
+    font-family: 'Space Grotesk', sans-serif;
+    color: #d4af37;
+    margin: 0;
+    line-height: 1;
+    letter-spacing: -0.05em;
+    opacity: 0.15;
+}
+
+.errorMessage {
+    font-size: 20px;
+    font-family: 'Manrope', sans-serif;
+    color: #0A0A0A;
+    margin: 20px 0 40px;
+    line-height: 1.6;
+}
+
+.btnWrapper {
+    display: flex;
+    justify-content: flex-start;
+    padding: 20px 3.8rem;
+}
+
+.backButton {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 20px;
+    color: black;
+    background-color: #ffffff;
+    border-radius: 12px;
+    font-family: 'Manrope', sans-serif;
+    font-weight: 500;
+    font-size: 14px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    /* text-transform: lowercase; */
+    /* border: 1px solid #d4af37; */
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+    width: 150px;
+    border: 1px solid var(--brand) !important;
+    white-space: nowrap;
+}
+
+.backButton:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+    background-color: #fcfcfc;
+}
+
+.btnIcons {
+    font-size: 24px !important;
+
+}
+
+.footerWrapper {
+    background-color: #7a1f1f; /* Fallback for --brand if not defined */
+    background-color: var(--brand);
+    height: 150px;
+    display: flex;
+    align-items: center;
+    padding-left: 3.8rem;
+}
+
+.footerLogo {
+    width: 120px;
+    height: auto;
+}
+
+@media (max-width: 768px) {
+    .errorCode {
+        font-size: 80px;
+    }
+    
+    .contentSection {
+        padding: 60px 0;
+    }
+
+    .btnWrapper {
+        padding: 20px 2rem;
+    }
+
+    .footerWrapper {
+        padding-left: 2rem;
+    }
+}
