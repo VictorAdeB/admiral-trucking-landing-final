@@ -397,7 +397,7 @@ nav a:hover {
   position: relative;
   height: 823px;
   width: 100%;
-  background-image: url('../src/assets/pexels-photo-by-jonathan-cooper.png');
+  background-image: url('../assets/jonathan-cooper.png');
   background-size: cover;
   background-position: center;
   /* margin: 0 !important;
@@ -729,7 +729,7 @@ nav a:hover {
    .hiddenimg {
   position: absolute;
    width: auto;
-    height: 183px;
+    height: 223px;
    /* width: 382px;
     height: 383px; */
      top: 13px;

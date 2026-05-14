@@ -10,7 +10,10 @@ const NotFound = () => {
 
   return (
     <div>
-      <div className={classes.btnWrapper}>
+    
+
+      <main className={classes.notFoundWrapper}>
+          <div className={classes.btnWrapper}>
         <button 
           onClick={() => navigate("/")} 
           className={classes.backButton}
@@ -20,7 +23,6 @@ const NotFound = () => {
         </button>
       </div>
 
-      <main className={classes.notFoundWrapper}>
         <Hero 
           title="No Page Found" 
           subtitle="Error 404" 

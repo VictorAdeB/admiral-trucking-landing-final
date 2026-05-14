@@ -1,8 +1,8 @@
 import styles from "./Career.module.css";
 import Hero from "../components/Hero";
-import Footer from "../components/Footer";
+import Footer from "../Components/Footer";
 import Jobs from "../asset/pngwing.com - 2022-10-16T135632 1.png";
-import Header from "../components/Header";
+import Header from "../Components/Header";
 
 function Career() {
   return (

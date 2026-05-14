@@ -1,7 +1,7 @@
 import { Container, Grid, TextInput, Textarea, Button } from "@mantine/core";
 import classes from "./Contact.module.css";
-import Footer from "../components/Footer";
-import Header from "../components/Header";
+import Footer from "../Components/Footer";
+import Header from "../Components/Header";
 import Hero from "../components/Hero";
 import Locate from "../asset/location.svg";
 import Email from "../asset/sms.svg";

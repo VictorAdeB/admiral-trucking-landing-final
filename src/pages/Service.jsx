@@ -1,7 +1,7 @@
-import { Container, Grid } from "@mantine/core";
+import { Container } from "@mantine/core";
 import classes from "./Service.module.css";
-import Footer from "../components/Footer";
-import Header from "../components/Header";
+import Footer from "../Components/Footer";
+import Header from "../Components/Header";
 import Hero from "../components/Hero";
 import Truck1 from "../asset/Group 17.png";
 import Truck2 from "../asset/Group 16.png";

@@ -122,3 +122,13 @@ li {
   /* position: relative;
   left: 0px; */
 }
+
+@media (max-width: 768px) {
+.jobDetails {
+  margin-top: -150px !important;
+}
+
+.content img {
+  top: -80px !important;
+}
+}

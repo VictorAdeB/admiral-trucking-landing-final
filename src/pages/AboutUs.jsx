@@ -1,7 +1,7 @@
 import styles from "./AboutUs.module.css";
-import Hero from "../components/Hero";   // adjust path if needed
-import Footer from "../components/Footer";
-import Header from "../components/Header";
+import Hero from "../Components/Hero";   // adjust path if needed
+import Footer from "../Components/Footer";
+import Header from "../Components/Header";
 
 function AboutUs() {
   return (
