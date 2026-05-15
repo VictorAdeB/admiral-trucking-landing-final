@@ -1,7 +1,7 @@
 import { useNavigate } from "react-router-dom";
 // import { HiOutlineArrowNarrowLeft } from "react-icons/hi";
 import { FaArrowLeft } from "react-icons/fa";
-import Hero from "../components/Hero";
+import Hero from "../Components/Hero";
 import classes from "./NotFound.module.css";
 import mainLogo from "../assets/admiral-trucker-logo.png";
 

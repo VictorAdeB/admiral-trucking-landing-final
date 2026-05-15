@@ -1,16 +1,48 @@
-# React + Vite
+# Admiral Trucker Landing Page
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A streamlined, responsive logistics landing page built with React and Vite.
 
-Currently, two official plugins are available:
+## 🚀 Tech Stack
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+* **Framework:** [React](https://reactjs.org/) (Vite)
+* **Routing:** [React Router](https://reactrouter.com/)
+* **Styling:** CSS Modules
+* **Icons:** [React Icons](https://react-icons.github.io/react-icons/)
 
-## React Compiler
+## 📂 Project Structure
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+### Pages
+* `Landing`: Main overview and welcome page.
+* `Tracking`: Real-time shipment tracking interface.
+* `Services`: Detailed list of logistics and freight offerings.
+* `AboutUs`: Company history and mission statement.
+* `Career`: Job opportunities and recruitment information.
+* `ContactUs`: Inquiry form and office locations.
+* `NotFound`: Custom 404 error page.
 
-## Expanding the ESLint configuration
+### Components
+* `Header`: Global navigation bar.
+* `Hero`: Impactful landing section with call-to-action.
+* `Footer`: Global site footer with links and social icons.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 🛠️ Installation & Setup
+
+1.  **Clone the repository:**
+    ```bash
+    git clone https://github.com/yourusername/admiral-trucker.git
+    ```
+
+2.  **Install dependencies:**
+    ```bash
+    npm install
+    ```
+
+3.  **Run the development server:**
+    ```bash
+    npm run dev
+    ```
+
+4.  **Build for production:**
+    ```bash
+    npm run build
+    ```
